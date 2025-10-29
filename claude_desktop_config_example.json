@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "todoist": {
+      "command": "python",
+      "args": ["/Users/username/mcp-servers/todoist/todoist_mcp.py"],
+      "env": {
+        "TODOIST_API_TOKEN": "0123456789abcdef0123456789abcdef01234567"
+      }
+    }
+  }
+}
